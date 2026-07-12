@@ -1,0 +1,6 @@
+{
+  "name": "Ewan Premium Real Estate",
+  "description": "A luxury-themed real estate search, interactive map exploration, and agent property listing platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
